@@ -1,0 +1,22 @@
+{
+  "name": "web3coverage",
+  "version": "1.0.0",
+  "description": "Live crypto prices, market overview, news summaries, token unlocks and verified airdrops from web3coverage.com. Read-only, no API key.",
+  "author": {
+    "name": "web3coverage",
+    "url": "https://web3coverage.com"
+  },
+  "homepage": "https://web3coverage.com",
+  "repository": "https://github.com/web3coverage/crypto-data-mcp",
+  "license": "MIT",
+  "keywords": [
+    "crypto",
+    "bitcoin",
+    "market-data",
+    "news",
+    "token-unlocks",
+    "airdrops",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://web3coverage.com/en/privacy"
+}
