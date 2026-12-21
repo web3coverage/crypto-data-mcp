@@ -1,6 +1,6 @@
 {
   "name": "web3coverage",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Live crypto prices, market overview, news summaries, token unlocks and verified airdrops from web3coverage.com. Read-only, no API key.",
   "author": {
     "name": "web3coverage",
@@ -18,5 +18,9 @@
     "airdrops",
     "mcp"
   ],
-  "privacyPolicyUrl": "https://web3coverage.com/en/privacy"
+  "privacyPolicyUrl": "https://web3coverage.com/en/privacy",
+  "displayName": "web3coverage",
+  "supportUrl": "mailto:help@web3coverage.com",
+  "documentationUrl": "https://github.com/web3coverage/crypto-data-mcp/tree/main/claude-plugin",
+  "termsOfServiceUrl": "https://web3coverage.com/en/terms"
 }
