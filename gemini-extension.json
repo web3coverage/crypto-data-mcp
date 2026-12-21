@@ -1,0 +1,10 @@
+{
+  "name": "web3coverage",
+  "version": "1.0.0",
+  "description": "Live crypto prices, market overview, news summaries, token unlocks and airdrops from web3coverage.com. Read-only, no API key.",
+  "mcpServers": {
+    "web3coverage": {
+      "httpUrl": "https://web3coverage.com/mcp"
+    }
+  }
+}
