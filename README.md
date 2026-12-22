@@ -57,7 +57,7 @@ Contact: ads@web3coverage.com
 
 ## Live snapshot
 
-Updated every hour by [crypto-market-action](https://github.com/marketplace/actions/crypto-market-snapshot), a GitHub Action built on this endpoint.
+Updated every 6 hours by [crypto-market-action](https://github.com/marketplace/actions/crypto-market-snapshot), a GitHub Action built on this endpoint.
 
 <!-- CRYPTO:START -->
 | Coin | Price | 24h | 7d |
