@@ -54,3 +54,10 @@ Free to use with a fair-use limit of 120 requests per 10 minutes per IP address.
 Prices and news update every few minutes, unlocks and airdrops several times a day. Open datasets: [web3-open-data](https://github.com/web3coverage/web3-open-data).
 
 Contact: ads@web3coverage.com
+
+## Live snapshot
+
+Updated every hour by [crypto-market-action](https://github.com/marketplace/actions/crypto-market-snapshot), a GitHub Action built on this endpoint.
+
+<!-- CRYPTO:START -->
+<!-- CRYPTO:END -->
