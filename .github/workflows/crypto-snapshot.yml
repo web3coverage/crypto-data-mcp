@@ -1,0 +1,23 @@
+name: Crypto snapshot
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/crypto-snapshot.yml
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: web3coverage/crypto-market-action@v1
+        with:
+          symbols: BTC,ETH,SOL,BNB,XRP
+          file: README.md
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --quiet || (git commit -am "Update crypto snapshot" && git push)
