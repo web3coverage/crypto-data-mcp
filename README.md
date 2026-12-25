@@ -62,13 +62,13 @@ Updated every 6 hours by [crypto-market-action](https://github.com/marketplace/a
 <!-- CRYPTO:START -->
 | Coin | Price | 24h | 7d |
 |---|---:|---:|---:|
-| [BTC](https://web3coverage.com/en/coin/bitcoin?utm_source=github&utm_medium=addon&utm_campaign=action) | $48,540 | +3.24% | +5.11% |
-| [ETH](https://web3coverage.com/en/coin/ethereum?utm_source=github&utm_medium=addon&utm_campaign=action) | $1,542 | +1.67% | +3.54% |
-| [SOL](https://web3coverage.com/en/coin/solana?utm_source=github&utm_medium=addon&utm_campaign=action) | $60.08 | +0.63% | +2.94% |
-| [BNB](https://web3coverage.com/en/coin/bnb?utm_source=github&utm_medium=addon&utm_campaign=action) | $459.97 | +1.53% | +3.43% |
-| [XRP](https://web3coverage.com/en/coin/xrp?utm_source=github&utm_medium=addon&utm_campaign=action) | $0.8018 | +3.66% | +3.06% |
+| [BTC](https://web3coverage.com/en/coin/bitcoin?utm_source=github&utm_medium=addon&utm_campaign=action) | $49,483 | +4.96% | +10.10% |
+| [ETH](https://web3coverage.com/en/coin/ethereum?utm_source=github&utm_medium=addon&utm_campaign=action) | $1,565 | +2.35% | +8.66% |
+| [SOL](https://web3coverage.com/en/coin/solana?utm_source=github&utm_medium=addon&utm_campaign=action) | $61.47 | +4.07% | +9.35% |
+| [BNB](https://web3coverage.com/en/coin/bnb?utm_source=github&utm_medium=addon&utm_campaign=action) | $464.35 | +2.37% | +6.51% |
+| [XRP](https://web3coverage.com/en/coin/xrp?utm_source=github&utm_medium=addon&utm_campaign=action) | $0.8138 | +5.04% | +6.47% |
 
-Market cap $1.74T · BTC dominance 55.8% · Fear and Greed 13 (Extreme fear)
+Market cap $1.78T · BTC dominance 55.38% · Fear and Greed 15 (Extreme fear)
 
-Updated 2026-12-24 19:07 UTC · Data: [web3coverage](https://web3coverage.com/en/charts?utm_source=github&utm_medium=addon&utm_campaign=action)
+Updated 2026-12-25 01:22 UTC · Data: [web3coverage](https://web3coverage.com/en/charts?utm_source=github&utm_medium=addon&utm_campaign=action)
 <!-- CRYPTO:END -->
