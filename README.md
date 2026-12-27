@@ -1,5 +1,7 @@
 # web3coverage crypto data MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-web3coverage-crypto-data-mcp-2466ef83/badge.svg)](https://www.tensorblock.co/mcp/servers/github-web3coverage-crypto-data-mcp-2466ef83)
+
 Free, read-only crypto market data for AI assistants: prices, market overview, news, token unlocks and airdrops. Remote MCP server over Streamable HTTP. No API key, no sign-up, nothing to install.
 
 Endpoint: `https://web3coverage.com/mcp`
