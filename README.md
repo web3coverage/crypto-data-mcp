@@ -1,26 +1,28 @@
 # web3coverage crypto data MCP server
 
-Free, read-only crypto market data for AI assistants. Remote MCP server, Streamable HTTP, no API key and no sign-up.
+Free, read-only crypto market data for AI assistants: prices, market overview, news, token unlocks and airdrops. Remote MCP server over Streamable HTTP. No API key, no sign-up, nothing to install.
 
 Endpoint: `https://web3coverage.com/mcp`
 
 Official MCP Registry name: `com.web3coverage/crypto-data`
 
-## Tools
+## Connect in a minute
 
-| Tool | What it returns |
-|:---|:---|
-| `get_crypto_prices` | Prices and 24h change for the top 100 coins |
-| `get_market_overview` | Total market cap, BTC dominance, Fear & Greed index |
-| `get_crypto_news` | Latest crypto stories with short summaries from about 30 outlets |
-| `get_token_unlocks` | Upcoming token unlocks with value and share of supply |
-| `get_airdrops` | Open and announced airdrops, each checked against the project's own site |
+Claude Code:
 
-Every answer links back to the source page on [web3coverage.com](https://web3coverage.com/en?utm_source=mcp&utm_medium=bio&utm_campaign=github).
+```bash
+claude mcp add --transport http web3coverage https://web3coverage.com/mcp
+```
 
-## Connect
+Claude on the web and desktop: add the connector from the [Claude directory](https://claude.ai/directory/connectors/web3coverage-crypto-data).
 
-Claude Desktop, Cursor and other clients that support remote MCP servers:
+Gemini CLI:
+
+```bash
+gemini extensions install https://github.com/web3coverage/crypto-data-mcp
+```
+
+Cursor, VS Code and other clients that support remote MCP servers:
 
 ```json
 {
@@ -42,6 +44,54 @@ Clients that only run local servers can use `mcp-remote`:
       "args": ["-y", "mcp-remote", "https://web3coverage.com/mcp"]
     }
   }
+}
+```
+
+Then ask your assistant something like "How is the crypto market today?" or "Which token unlocks are due this week?".
+
+## Tools
+
+| Tool | What it returns | Parameters |
+|:---|:---|:---|
+| `get_crypto_prices` | Price, 1h, 24h, 7d and 30d change, market cap and volume for the top 100 coins | `symbols` (up to 50 tickers) or `limit` (1 to 100) |
+| `get_market_overview` | Total market cap, BTC and ETH dominance, Fear and Greed index, top gainers | none |
+| `get_crypto_news` | Latest crypto stories with short summaries from about 30 outlets | `lang` (`en` or `ru`), `query`, `limit` (1 to 30) |
+| `get_token_unlocks` | Upcoming token unlocks with value and share of supply | `days` (1 to 60), `limit` (1 to 50) |
+| `get_airdrops` | Open and announced airdrops, each checked against the project's own site | `include_ended` |
+
+Every answer links back to the source page on [web3coverage.com](https://web3coverage.com/en?utm_source=github&utm_medium=bio&utm_campaign=mcp).
+
+## Example
+
+No client at hand? The server answers plain JSON-RPC:
+
+```bash
+curl -s https://web3coverage.com/mcp \
+  -H 'content-type: application/json' \
+  -H 'accept: application/json, text/event-stream' \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"get_market_overview","arguments":{}}}'
+```
+
+The answer on 27 December 2026, shortened:
+
+```json
+{
+  "updated_utc": "2026-12-27T17:21:54.652Z",
+  "total_market_cap_usd": 1802685416738,
+  "volume_24h_usd": 42254844080,
+  "btc_dominance_pct": 55.3,
+  "eth_dominance_pct": 10.83,
+  "fear_greed_index": 16,
+  "top_gainers_24h": [
+    {
+      "symbol": "TAO",
+      "name": "Bittensor",
+      "price_usd": 184.48,
+      "change_24h_pct": 4.02,
+      "change_7d_pct": 8.71,
+      "url": "https://web3coverage.com/en/coin/bittensor"
+    }
+  ]
 }
 ```
 
