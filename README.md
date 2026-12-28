@@ -6,6 +6,8 @@ Endpoint: `https://web3coverage.com/mcp`
 
 Official MCP Registry name: `com.web3coverage/crypto-data`
 
+Also listed in the [Claude connector directory](https://claude.ai/directory/connectors/web3coverage-crypto-data) and the [TensorBlock MCP index](https://tensorblock.co/mcp/servers/github-web3coverage-crypto-data-mcp-2466ef83).
+
 ## Connect in a minute
 
 Claude Code:
