@@ -97,6 +97,8 @@ The answer on 27 December 2026, shortened:
 }
 ```
 
+A full script that prints a short market brief: [examples/market_brief.py](examples/market_brief.py).
+
 ## Limits
 
 Free to use with a fair-use limit of 120 requests per 10 minutes per IP address. Data is for information only.
